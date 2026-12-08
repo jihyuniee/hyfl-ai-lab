@@ -19,7 +19,7 @@ npm run preview   # 빌드 결과 미리보기
 src/
   content/docs/    # 모든 페이지 콘텐츠 (Markdown/MDX)
     part1/ part2/ part3/ part6/ part7/   # 이론 챕터
-    project1.mdx project2.mdx project3.mdx  # 3개 Project Lab
+    project1.mdx project3.mdx  # Project Lab 원고
     teacher/         # 교사용 페이지
   components/        # Hero, Callout, Steps, FlowDiagram, ProjectCard 등 공통 컴포넌트
   styles/custom.css  # 디자인 시스템 (색상 토큰, 다크/라이트 모드, 반응형, 프린트)
@@ -33,7 +33,7 @@ astro.config.mjs     # Starlight 사이드바 및 사이트 설정
 
 ## 콘텐츠 구조
 
-7개 Part + 3개 Project Lab으로 구성됩니다. 자세한 커리큘럼 설계와 차시 운영안은 사이트 내 [교사용 · 수업 운영 가이드](https://jihyuniee.github.io/hyfl-ai-lab/teacher/guide/)를 참고하세요.
+교과서 본문과 Project Lab으로 구성됩니다. 자세한 커리큘럼 설계와 차시 운영안은 사이트 내 [교사용 · 수업 운영 가이드](https://jihyuniee.github.io/hyfl-ai-lab/teacher/guide/)를 참고하세요.
 
 ### 번외 · 내 프로젝트에 카카오맵 넣기
 

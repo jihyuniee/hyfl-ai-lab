@@ -90,9 +90,8 @@ export default defineConfig({
 							label: 'Ⅲ단원. 책임 있는 AI와 성찰',
 							collapsed: false,
 							items: [
-								{ label: '9. 선택: 핵심 아이디어 표현하기', link: '/project2/' },
-								{ label: '10. AI를 책임 있게 사용한다는 것은?', link: '/ethics/' },
-								{ label: '11. 처음의 질문으로 돌아가기', link: '/part7/' },
+								{ label: '9. AI를 책임 있게 사용한다는 것은?', link: '/ethics/' },
+								{ label: '10. 처음의 질문으로 돌아가기', link: '/part7/' },
 							],
 						},
 
