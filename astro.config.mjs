@@ -15,13 +15,10 @@ function stripLiteralDoubleAsterisks() {
 }
 
 const lockedLessonPaths = [
-	'/src/content/docs/project2.mdx',
 	'/src/content/docs/project3.mdx',
-	'/src/content/docs/ethics/index.mdx',
 	'/src/content/docs/part3/ch5.mdx',
 	'/src/content/docs/part3/ch6.mdx',
 	'/src/content/docs/part6/index.mdx',
-	'/src/content/docs/part7/index.mdx',
 ];
 
 // 현재 수업 진도 이후의 원고는 보존하되, 웹교과서에서는 공개 안내만 표시합니다.
@@ -93,9 +90,9 @@ export default defineConfig({
 							label: 'Ⅲ단원. 책임 있는 AI와 성찰',
 							collapsed: false,
 							items: [
-								{ label: '9. 선택: 핵심 아이디어 표현하기 · 다음에 공개', link: '/project2/' },
-								{ label: '10. AI를 책임 있게 사용한다는 것은? · 다음에 공개', link: '/ethics/' },
-								{ label: '11. 처음의 질문으로 돌아가기 · 다음에 공개', link: '/part7/' },
+								{ label: '9. 선택: 핵심 아이디어 표현하기', link: '/project2/' },
+								{ label: '10. AI를 책임 있게 사용한다는 것은?', link: '/ethics/' },
+								{ label: '11. 처음의 질문으로 돌아가기', link: '/part7/' },
 							],
 						},
 
